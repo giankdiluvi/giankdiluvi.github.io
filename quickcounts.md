@@ -84,7 +84,7 @@ La estadística detrás de los conteos rápidos de 2018.
    ')">
  <i class="fas fa-copy" style="font-size:20px"></i> copy bibtex
 </a> &emsp;
-<a href="http://laberintos.itam.mx/archivo/numero-48/">
+<a href="/docs/quick_counts_laberintos.pdf">
   <i class="fas fa-external-link-alt" style="font-size:20px"></i> publication
 </a> &emsp;
 <a href="https://github.com/GiankDiluvi/Mexico2018Elections_QuickCounts">
