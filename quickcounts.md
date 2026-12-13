@@ -32,8 +32,12 @@ as his research assistant for this project, along with
 We devised the sampling design for the state of Chiapas,
 and estimated the results for the governorship elections in
 Chiapas, Guanajuato, and Morelos.
-Most importantly, we also estimated the Presidential election results
-(which was done by combining the results from multiple models, ours included).
+Most importantly, we also estimated the Presidential election results,
+which was done by combining the results from multiple models, ours included.
+In fact, I got to print the 
+[official election-night statistical projection report](/docs/quick_counts_signed_results.pdf).
+This report was signed by the quick counts committee and handed to INE's President, 
+who broadcast the results on national television.
 
 
 
